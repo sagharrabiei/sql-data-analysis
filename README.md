@@ -88,7 +88,7 @@ Associating films with categories makes it easier to analyze movie data
 by genre and understand patterns in film characteristics.
 
 
-# Example Analysis Tasks
+## Example Analysis Tasks
 
 The SQL queries in this repository address several practical analytical tasks, including:
 
@@ -101,7 +101,7 @@ The SQL queries in this repository address several practical analytical tasks, i
 
 These queries demonstrate how SQL can be used to explore data, answer business questions, and modify records within a relational database.
 
-# Skills Demonstrated
+## Skills Demonstrated
 
 This project demonstrates several important SQL concepts used in
 real-world data work:
